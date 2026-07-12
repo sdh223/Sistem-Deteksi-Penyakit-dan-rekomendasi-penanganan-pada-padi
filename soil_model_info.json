@@ -1,0 +1,35 @@
+{
+    "model_name": "MLP for Soil Classification",
+    "feature_columns": [
+        "temperature",
+        "humidity",
+        "ph",
+        "soil_moisture_%"
+    ],
+    "num_features": 4,
+    "num_classes": 6,
+    "class_names": [
+        "Optimal",
+        "Perlu Pemantauan",
+        "Suhu Tinggi",
+        "Tanah Asam",
+        "Tanah Kering",
+        "Terlalu Lembap"
+    ],
+    "class_mapping": {
+        "0": "Optimal",
+        "1": "Perlu Pemantauan",
+        "2": "Suhu Tinggi",
+        "3": "Tanah Asam",
+        "4": "Tanah Kering",
+        "5": "Terlalu Lembap"
+    },
+    "test_accuracy": 0.8933333158493042,
+    "test_precision": 0.9086757898330688,
+    "test_recall": 0.8844444155693054,
+    "f1_score": 0.8963963270724795,
+    "total_samples": 1500,
+    "train_samples": 1050,
+    "val_samples": 225,
+    "test_samples": 225
+}
